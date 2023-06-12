@@ -1,7 +1,7 @@
 ```js
 {
   entities: {
-    ratings: {
+    reviews: {
       1: {
          id: 1,
          rating: 3/5,
