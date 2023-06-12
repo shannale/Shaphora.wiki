@@ -4,7 +4,8 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
+| `first_name`      | string    | not null                  |
+| `last_name`       | string    | not null                  |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
@@ -23,7 +24,7 @@
 | `name`               | string    | not null                       |
 | `brand`              | string    | not null                       |
 | `description`        | text      | not null                       |
-| `price`              | integer   | not null                       |
+| `price`              | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -35,7 +36,6 @@
 | `id`                 | bigint    | not null, primary key          |
 | `product_id`         | integer   | not null                       |
 | `user_id`            | bigint    | not null                       |
-| `price`              | integer   | not null                       |
 | `quantity`           | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
