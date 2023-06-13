@@ -1,0 +1,22 @@
+## Frontend Routes
++ `/`
+  + `IndexPage`
++ `/login`
+  + `LoginForm`
++ `/signup`
+  + `SignUpForm`
++ `/users/userId`
+  + `ReviewsIndex`
+    + `ReviewIndexProduct`
++ `/products/brand`
+  + `BrandIndex`
++ `/products/productId`
+  + `ProductComponent`
+  + `ReviewsIndex
++ `/reviews/new
+  + ReviewFrom
++ `/reviews/reviewId
++ `/reviews/reviewsId/edit`
+  + `ReviewForm`
++ `/cartItems`
+  + `CartComponent`
