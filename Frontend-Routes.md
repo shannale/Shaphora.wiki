@@ -12,9 +12,9 @@
   + `BrandIndex`
 + `/products/productId`
   + `ProductComponent`
-  + `ReviewsIndex
-+ `/reviews/new
-  + ReviewFrom
+  + `ReviewsIndex`
++ `/reviews/new`
+  + `ReviewForm`
 + `/reviews/reviewId
 + `/reviews/reviewsId/edit`
   + `ReviewForm`
