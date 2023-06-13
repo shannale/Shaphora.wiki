@@ -7,7 +7,7 @@
   + `SignUpForm`
 + `/users/userId`
   + `ReviewsIndex`
-    + `ReviewIndexProduct`
+    + `ReviewsIndexProduct`
 + `/products/brand`
   + `BrandIndex`
 + `/products/productId`
