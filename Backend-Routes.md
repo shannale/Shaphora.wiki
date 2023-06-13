@@ -16,7 +16,7 @@
 + `DELETE /api/session` - log out
 
 ### `products`
-+ `GET /api/chirps` - returns list of products
++ `GET /api/products` - returns list of products
 + `GET /api/products/:id` - returns specific product information 
 
 ### `reviews`
