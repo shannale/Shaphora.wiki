@@ -7,3 +7,6 @@ Shaphora, a Sephora clone, is an application that allows users to search, rate, 
 + [Feature List](feature-list)
 + [Schema](schema)
 + [Sample State](sample-state)
++ [Backend Routes](backend-routes)
++ [Frontend Routes](frontend-routes)
+
