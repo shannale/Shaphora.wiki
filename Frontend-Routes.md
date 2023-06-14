@@ -15,8 +15,6 @@
   + `ReviewsIndex`
 + `/reviews/new`
   + `ReviewForm`
-+ `/reviews/reviewId`
-  + `ReviewShow`
 + `/reviews/reviewsId/edit`
   + `ReviewForm`
 + `/cartItems`
