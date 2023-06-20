@@ -20,12 +20,13 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `name`               | string    | not null                       |
+| `name`               | string    | not null, indexed              |
 | `brand`              | string    | not null                       |
 | `description`        | text      | not null                       |
 | `price`              | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
+
 
 
 
